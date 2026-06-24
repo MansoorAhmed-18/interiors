@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Space | Premium Modern Interior Design</title>
+  <meta name="description" content="Aura Space crafts luxury minimalist interior sanctuaries. Explore our interactive portfolio, discover your aesthetic with our interior style quiz, and see before/after transformations.">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- CSS Style -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="custom-cursor" class="custom-cursor"></div>
+  <div id="custom-cursor-dot" class="custom-cursor-dot"></div>
+
+  <!-- Navigation Bar -->
+  <header id="main-header" class="main-header">
+    <div class="container header-container">
+      <a href="#hero" id="logo" class="logo">
+        <span class="logo-accent">AURA</span> SPACE
+      </a>
+      
+      <!-- Nav Links -->
+      <nav id="nav-menu" class="nav-menu">
+        <ul>
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#transform" class="nav-link">Before/After</a></li>
+          <li><a href="#quiz" class="nav-link">Style Quiz</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#process" class="nav-link">Process</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme Switcher & CTA -->
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-nav">Start Project</a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-menu" class="mobile-menu">
+    <ul>
+      <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+      <li><a href="#transform" class="mobile-nav-link">Before/After</a></li>
+      <li><a href="#quiz" class="mobile-nav-link">Style Quiz</a></li>
+      <li><a href="#portfolio" class="mobile-nav-link">Portfolio</a></li>
+      <li><a href="#process" class="mobile-nav-link">Process</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Cinematic Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-tagline uppercase animate-fade-in">Bespoke Architectural Interiors</span>
+          <h1 class="hero-title animate-slide-up">
+            Shaping Spaces, <br>
+            <span class="serif text-gradient">Sculpting Stories</span>
+          </h1>
+          <p class="hero-description animate-fade-in-delayed">
+            We translate architectural potential into beautiful, functional living environments that reflect your individual identity. Explore spatial narratives tailor-made for luxury comfort.
+          </p>
+          <div class="hero-actions animate-fade-in-delayed">
+            <a href="#portfolio" class="btn btn-primary">Explore Portfolio</a>
+            <a href="#quiz" class="btn btn-secondary">Discover Your Style</a>
+          </div>
+          <div class="hero-stats animate-fade-in-delayed">
+            <div class="stat-item">
+              <span class="stat-number">12+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">250+</span>
+              <span class="stat-label">Designed Spaces</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">15</span>
+              <span class="stat-label">Design Awards</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-showcase animate-scale-in">
+          <div class="image-wrapper">
+            <img src="assets/hero.png" alt="Luxury Minimalist Living Room by Aura Space" class="hero-image">
+            <div class="glass-card hero-overlay-card">
+              <span class="card-subtitle">Latest Project</span>
+              <h3 class="card-title">Travertine & Oak Residence</h3>
+              <a href="#portfolio" class="card-link">
+                View Project 
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#transform" class="scroll-indicator" aria-label="Scroll to next section">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- Before / After Slider Section -->
+    <section id="transform" class="transform-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline uppercase">The Transformation</span>
+          <h2 class="section-title">Visualizing the Modern Metamorphosis</h2>
+          <p class="section-description">
+            Drag the slider handle to witness the dramatic transition from a dark, outdated area into a warm, open-concept organic minimalist sanctuary.
+          </p>
+        </div>
+
+        <div class="slider-wrapper">
+          <div id="before-after-slider" class="before-after-slider">
+            <!-- After Image (Base) -->
+            <img src="assets/after.png" alt="Modern renovated living room" class="slider-image image-after">
+            
+            <!-- Before Image (Overlaid & Clipped) -->
+            <div class="image-before-wrapper" id="before-wrapper">
+              <img src="assets/before.png" alt="Old cluttered living room" class="slider-image image-before">
+            </div>
+
+            <!-- Labels -->
+            <span class="slider-label label-before">BEFORE</span>
+            <span class="slider-label label-after">AFTER</span>
+
+            <!-- Resize/Drag Handle -->
+            <div class="slider-handle" id="slider-handle">
+              <div class="handle-line"></div>
+              <div class="handle-button">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </div>
+              <div class="handle-line"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Style Quiz & Moodboard Section -->
+    <section id="quiz" class="quiz-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline uppercase">Interactive Experience</span>
+          <h2 class="section-title">Discover Your Design Aesthetic</h2>
+          <p class="section-description">
+            Confused between styling principles? Answer three brief questions about your preferences, and our style engine will map out your ideal design profile.
+          </p>
+        </div>
+
+        <div class="quiz-container-box glass-card">
+          <!-- Quiz Flow -->
+          <div id="quiz-flow" class="quiz-flow">
+            <!-- Progress Bar -->
+            <div class="quiz-progress-bar">
+              <div id="quiz-progress" class="quiz-progress" style="width: 33%"></div>
+            </div>
+            
+            <!-- Step Indicators -->
+            <div class="step-indicator">
+              <span class="step-dot active" data-step="1">1</span>
+              <span class="step-dot" data-step="2">2</span>
+              <span class="step-dot" data-step="3">3</span>
+            </div>
+
+            <!-- Question 1 -->
+            <div class="quiz-step active" data-step="1">
+              <h3 class="quiz-question">Which color theme makes you feel most at ease?</h3>
+              <div class="quiz-options-grid">
+                <button class="quiz-option" data-value="warm-neutrals">
+                  <div class="color-preview warm-neutral-colors">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="option-title">Earthy Warm Neutrals</span>
+                  <span class="option-description">Oak, cream, soft beige, and warm clay.</span>
+                </button>
+                <button class="quiz-option" data-value="dark-moody">
+                  <div class="color-preview dark-moody-colors">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="option-title">Dark & Moody</span>
+                  <span class="option-description">Charcoal, walnut, matte black, and brass.</span>
+                </button>
+                <button class="quiz-option" data-value="organic-greens">
+                  <div class="color-preview organic-green-colors">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="option-title">Organic Green Oasis</span>
+                  <span class="option-description">Sage green, sand, off-white, and terracotta.</span>
+                </button>
+                <button class="quiz-option" data-value="jewel-tones">
+                  <div class="color-preview jewel-tone-colors">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="option-title">Vibrant Luxury Jewel</span>
+                  <span class="option-description">Emerald, navy, gold leaf, and rich mahogany.</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="quiz-step" data-step="2">
+              <h3 class="quiz-question">What raw material speaks to your lifestyle?</h3>
+              <div class="quiz-options-grid">
+                <button class="quiz-option" data-value="textured-woods">
+                  <span class="option-emoji">🪵</span>
+                  <span class="option-title">Textured Woods & Bouclé</span>
+                  <span class="option-description">Focusing on organic textures, flax linen, and white oak.</span>
+                </button>
+                <button class="quiz-option" data-value="marble-brass">
+                  <span class="option-emoji">✨</span>
+                  <span class="option-title">Veined Marble & Polished Brass</span>
+                  <span class="option-description">Sleek slabs of stone, metallic finishes, and glass.</span>
+                </button>
+                <button class="quiz-option" data-value="concrete-metal">
+                  <span class="option-emoji">🧱</span>
+                  <span class="option-title">Exposed Concrete & Matte Steel</span>
+                  <span class="option-description">Industrial, structural components, raw tactile surfaces.</span>
+                </button>
+                <button class="quiz-option" data-value="velvet-walnut">
+                  <span class="option-emoji">🛋️</span>
+                  <span class="option-title">Rich Velvet & Deep Walnut</span>
+                  <span class="option-description">Comfortable textures, mid-century retro details, curves.</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="quiz-step" data-step="3">
+              <h3 class="quiz-question">How do you prefer to interact with a space?</h3>
+              <div class="quiz-options-grid">
+                <button class="quiz-option" data-value="minimalism">
+                  <span class="option-emoji">🧘</span>
+                  <span class="option-title">Minimalist Calm</span>
+                  <span class="option-description">Everything tucked away, wide open, decluttered surfaces.</span>
+                </button>
+                <button class="quiz-option" data-value="cozy-layered">
+                  <span class="option-emoji">📚</span>
+                  <span class="option-title">Cozy & Curated</span>
+                  <span class="option-description">Shelves of art, layers of rugs, collectibles, and soft lighting.</span>
+                </button>
+                <button class="quiz-option" data-value="bold-artistic">
+                  <span class="option-emoji">🎨</span>
+                  <span class="option-title">Dramatic & Statement-Making</span>
+                  <span class="option-description">Eye-catching furniture shapes, bold contrast, sculptural art.</span>
+                </button>
+                <button class="quiz-option" data-value="integrated-nature">
+                  <span class="option-emoji">🌿</span>
+                  <span class="option-title">Biophilic Connection</span>
+                  <span class="option-description">Sunlit reading corners, integrated planters, blurred indoor/outdoor.</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Quiz Navigation -->
+            <div class="quiz-nav">
+              <button id="quiz-prev-btn" class="btn btn-secondary" disabled>Back</button>
+              <button id="quiz-next-btn" class="btn btn-primary" disabled>Next Step</button>
+            </div>
+          </div>
+
+          <!-- Quiz Result Screen (Initially Hidden) -->
+          <div id="quiz-result" class="quiz-result hidden">
+            <div class="result-layout">
+              <div class="result-details">
+                <span class="result-pretitle">Your Architectural Identity is</span>
+                <h3 id="result-style-title" class="result-title">Japandi Organic</h3>
+                <p id="result-style-description" class="result-description">
+                  Your preferences point directly towards Japandi Organic. You appreciate a delicate fusion of Japanese minimalism and Scandinavian warmth, utilizing raw tactile woods, earthy palettes, and uncluttered structural layouts to cultivate a feeling of peace.
+                </p>
+                <div class="result-key-features">
+                  <h4>Key Style Elements:</h4>
+                  <ul id="result-style-bullets">
+                    <li>Tactile natural wood (White Oak, Ash)</li>
+                    <li>Low-profile organic furniture shapes</li>
+                    <li>Wabi-sabi principles with artisanal pottery</li>
+                  </ul>
+                </div>
+                <div class="result-actions">
+                  <button id="restart-quiz-btn" class="btn btn-secondary">Retake Quiz</button>
+                  <a href="#contact" id="result-cta-btn" class="btn btn-primary">Book Consultation for This Style</a>
+                </div>
+              </div>
+              
+              <!-- Dynamically Generated Moodboard Preview -->
+              <div class="moodboard-container">
+                <span class="moodboard-title">Your Custom Style Palette & Moodboard</span>
+                <div id="moodboard-grid" class="moodboard-grid">
+                  <!-- Generated by JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Portfolio Section -->
+    <section id="portfolio" class="portfolio-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline uppercase">Portfolio</span>
+          <h2 class="section-title">Spaces Engineered for Living</h2>
+          <p class="section-description">
+            Explore a curated selection of our interior transformations. Filter by style to match your aesthetic interest.
+          </p>
+        </div>
+
+        <!-- Filters -->
+        <div class="portfolio-filters" id="portfolio-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="residential">Residential</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+          <button class="filter-btn" data-filter="minimalist">Minimalist</button>
+        </div>
+
+        <!-- Grid -->
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- Item 1 -->
+          <div class="portfolio-card show" data-category="residential">
+            <div class="card-img-container">
+              <img src="assets/residential.png" alt="Luxury residential marble kitchen design" class="portfolio-img">
+              <div class="portfolio-hover-overlay">
+                <span class="portfolio-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+                </span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Residential</span>
+              <h3 class="portfolio-item-title">Marble & Brass Kitchen</h3>
+              <p class="portfolio-item-loc">Oakridge, IL</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="portfolio-card show" data-category="commercial">
+            <div class="card-img-container">
+              <img src="assets/commercial.png" alt="Commercial biophilic cafe design" class="portfolio-img">
+              <div class="portfolio-hover-overlay">
+                <span class="portfolio-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+                </span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Commercial</span>
+              <h3 class="portfolio-item-title">The Botanist Espresso Bar</h3>
+              <p class="portfolio-item-loc">Chicago, IL</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="portfolio-card show" data-category="minimalist">
+            <div class="card-img-container">
+              <img src="assets/minimalist.png" alt="Minimalist Japandi bedroom space" class="portfolio-img">
+              <div class="portfolio-hover-overlay">
+                <span class="portfolio-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+                </span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Minimalist</span>
+              <h3 class="portfolio-item-title">Serene Wabi-Sabi Bedroom</h3>
+              <p class="portfolio-item-loc">Austin, TX</p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="portfolio-card show" data-category="minimalist">
+            <div class="card-img-container">
+              <img src="assets/after.png" alt="Organic minimalist living room renovation" class="portfolio-img">
+              <div class="portfolio-hover-overlay">
+                <span class="portfolio-action-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+                </span>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Minimalist</span>
+              <h3 class="portfolio-item-title">Earth & Oak Sanctuary</h3>
+              <p class="portfolio-item-loc">Westside, CA</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="portfolio-lightbox" class="portfolio-lightbox" aria-hidden="true" role="dialog">
+      <button id="lightbox-close" class="lightbox-close" aria-label="Close lightbox">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      
+      <button id="lightbox-prev" class="lightbox-nav-btn prev" aria-label="Previous image">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      
+      <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="">
+        <div class="lightbox-caption">
+          <span id="lightbox-cat" class="lightbox-cat">Category</span>
+          <h3 id="lightbox-title" class="lightbox-title">Project Name</h3>
+          <p id="lightbox-loc" class="lightbox-loc">Location</p>
+        </div>
+      </div>
+
+      <button id="lightbox-next" class="lightbox-nav-btn next" aria-label="Next image">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+
+    <!-- Design Process Section -->
+    <section id="process" class="process-section section-padding bg-light">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline uppercase">Our Journey Together</span>
+          <h2 class="section-title">The Path to Bespoke Design</h2>
+          <p class="section-description">
+            We follow a transparent, highly structured timeline that keeps you aligned at every stage, from concept brainstorming to final key handoff.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Step 1 -->
+          <div class="timeline-step">
+            <div class="timeline-number">01</div>
+            <div class="timeline-content glass-card">
+              <h3 class="timeline-title">Discovery & Moodboarding</h3>
+              <p class="timeline-text">
+                We sit down to learn about your functional needs, design aesthetic, and lifestyle goals. We produce rich moodboards and color scheme layouts that define the vibe before architectural drawing begins.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="timeline-step">
+            <div class="timeline-number">02</div>
+            <div class="timeline-content glass-card">
+              <h3 class="timeline-title">3D Visuals & Space Planning</h3>
+              <p class="timeline-text">
+                Our design team plans the floor layout down to the millimeter and produces beautiful photorealistic 3D renders. You'll see the exact materials, lighting placement, and customized furniture details.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="timeline-step">
+            <div class="timeline-number">03</div>
+            <div class="timeline-content glass-card">
+              <h3 class="timeline-title">Curation & Procurement</h3>
+              <p class="timeline-text">
+                We source bespoke furniture, commission local artisans, select custom fabrics, and specify architectural fixtures. We handle all ordering, tracking, and delivery logistics.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="timeline-step">
+            <div class="timeline-number">04</div>
+            <div class="timeline-content glass-card">
+              <h3 class="timeline-title">Execution & Styling</h3>
+              <p class="timeline-text">
+                We coordinate closely with contractors, overseeing layout setups, custom millwork installs, and wiring. The final stage is professional styling—bringing objects, art, and flowers to make it move-in ready.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline uppercase">Testimonials</span>
+          <h2 class="section-title">Resonating Client Experiences</h2>
+        </div>
+
+        <div class="testimonial-slider-container">
+          <div id="testimonial-slider" class="testimonial-slider">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <p class="testimonial-quote">
+                "Working with Aura Space completely changed how we experience our home. The team understood our preference for minimalism but kept it warm and highly functional for our young children. The style quiz was incredibly accurate!"
+              </p>
+              <div class="testimonial-client">
+                <span class="client-name">Sarah & Mark Jenkins</span>
+                <span class="client-info">Owners, Travertine Residence</span>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <p class="testimonial-quote">
+                "Our new cafe layout is a massive success. Not only is it visually breathtaking—drawing in social media attention—but the traffic flow and counter spacing are optimized perfectly for our baristas. Mansoor and the team are true masters."
+              </p>
+              <div class="testimonial-client">
+                <span class="client-name">Derrick Vance</span>
+                <span class="client-info">Founder, The Botanist Espresso Bar</span>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <p class="testimonial-quote">
+                "From the initial VR headset walk-through of the renders to the final key hand-over, the experience was seamless. They treated our budget with respect and the curation of lighting fixtures is pure genius."
+              </p>
+              <div class="testimonial-client">
+                <span class="client-name">Elena Rostova</span>
+                <span class="client-info">Homeowner, Wabi-Sabi Penthouse</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <div class="testimonial-controls">
+            <button id="prev-testimonial" class="slider-arrow" aria-label="Previous testimonial">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            </button>
+            <div class="testimonial-dots" id="testimonial-dots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+              <span class="dot" data-index="2"></span>
+            </div>
+            <button id="next-testimonial" class="slider-arrow" aria-label="Next testimonial">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Contact Section -->
+    <section id="contact" class="contact-section section-padding bg-darker">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Info Column -->
+          <div class="contact-info-col">
+            <span class="section-tagline uppercase">Get In Touch</span>
+            <h2 class="section-title">Let's Create Your Sanctuary</h2>
+            <p class="contact-sub">
+              Have a project in mind? Fill out our design inquiry form or book a free discovery call to share your spatial challenges.
+            </p>
+            
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="contact-text">
+                  <span class="contact-label">Call Us</span>
+                  <a href="tel:+13125550190" class="contact-link">+1 (312) 555-0190</a>
+                </div>
+              </div>
+              
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div class="contact-text">
+                  <span class="contact-label">Email Us</span>
+                  <a href="mailto:hello@auraspace.com" class="contact-link">hello@auraspace.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="contact-text">
+                  <span class="contact-label">Studio Location</span>
+                  <p class="contact-link-static">412 Grand Avenue, Chicago, IL 60611</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+              <a href="#" class="social-link" aria-label="Pinterest">Pinterest</a>
+              <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+          </div>
+
+          <!-- Form Column -->
+          <div class="contact-form-col">
+            <form id="contact-form" class="contact-form glass-card">
+              <h3 class="form-title">Start a Project Consultation</h3>
+              
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="form-name">Full Name *</label>
+                  <input type="text" id="form-name" required placeholder="E.g. Jennifer Lawrence">
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email Address *</label>
+                  <input type="email" id="form-email" required placeholder="E.g. jennifer@example.com">
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="form-service">Project Type *</label>
+                  <select id="form-service" required>
+                    <option value="" disabled selected>Select service...</option>
+                    <option value="residential">Residential Renovation</option>
+                    <option value="commercial">Commercial/Cafe Design</option>
+                    <option value="minimalist">Minimalist Consultation</option>
+                    <option value="other">Other custom work</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="form-timeline">Desired Timeline</label>
+                  <select id="form-timeline">
+                    <option value="immediate">Within 1-3 Months</option>
+                    <option value="medium">Within 3-6 Months</option>
+                    <option value="flexible">Flexible / Planning phase</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-budget">Estimated Budget Range: <span id="budget-val" class="budget-val">$50k - $100k</span></label>
+                <input type="range" id="form-budget" min="10000" max="300000" step="5000" value="75000">
+                <div class="budget-labels">
+                  <span>$10k</span>
+                  <span>$150k</span>
+                  <span>$300k+</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-msg">Briefly describe your spatial vision</label>
+                <textarea id="form-msg" rows="4" placeholder="Tell us about the room, your design style interest, or challenges..."></textarea>
+              </div>
+
+              <button type="submit" id="form-submit-btn" class="btn btn-primary btn-full">
+                <span>Send Project Inquiry</span>
+              </button>
+              
+              <div id="form-success" class="form-success-msg hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <p>Thank you! Your project request has been sent. We'll reply within 24 hours.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Elegant Footer -->
+  <footer class="main-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo logo-footer"><span class="logo-accent">AURA</span> SPACE</span>
+          <p class="brand-bio">Crafting premium, biophilic, and minimalist interior solutions that blend functionality with architectural art.</p>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h4 class="footer-col-title">Navigation</h4>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#transform">Before/After</a></li>
+              <li><a href="#quiz">Style Quiz</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Services</h4>
+            <ul>
+              <li><a href="#process">Residential</a></li>
+              <li><a href="#process">Commercial</a></li>
+              <li><a href="#process">Lighting Sourcing</a></li>
+              <li><a href="#process">Styling Advice</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Socials</h4>
+            <ul>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Pinterest</a></li>
+              <li><a href="#">LinkedIn</a></li>
+              <li><a href="#">Dribbble</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="copyright-section">
+          <p>© 2026 Aura Space Design. All rights reserved.</p>
+        </div>
+        <div class="creator-attribution">
+          <p>Designed by <span class="creator-name-prominent">Mansoor</span></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Javascript Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
